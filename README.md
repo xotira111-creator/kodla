@@ -5,3 +5,4 @@ YouTube: [@kodla_uz](https://www.youtube.com/@kodla_uz)
 Hammasi bepul: istalgan maqsadda ishlating (kafolatsiz). Hammasini birdan olish: **Code → Download ZIP**.
 
 - [Kompyuter yashirin so'zni harfma-harf topadi | Python o'yin](002-kompyuter-yashirin-so-zni-harf/)
+- [Tug'ilgan kuningiz haftaning qaysi kuni bo'lganini topamiz](003-tug-ilgan-kuningiz-haftaning-q/)
