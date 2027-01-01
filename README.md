@@ -6,3 +6,4 @@ Hammasi bepul: istalgan maqsadda ishlating (kafolatsiz). Hammasini birdan olish:
 
 - [Kompyuter yashirin so'zni harfma-harf topadi | Python o'yin](002-kompyuter-yashirin-so-zni-harf/)
 - [Tug'ilgan kuningiz haftaning qaysi kuni bo'lganini topamiz](003-tug-ilgan-kuningiz-haftaning-q/)
+- [Tosh, qaychi, qog'oz: kompyuter 1000 marta o'ynaydi](004-tosh-qaychi-qog-oz-kompyuter-1/)
